@@ -1,0 +1,10 @@
+{
+  "id": "chapter-4-bonus-1",
+  "chapter": "第 4 章加分題",
+  "level": "4-1 bonus",
+  "title": "感測器趨勢圖",
+  "difficulty": "解鎖挑戰",
+  "summary": "過濾感測器空值，繪製折線圖並標示平均值。",
+  "warn": "完成程式後提交評測",
+  "unlock_rule": "free"
+}

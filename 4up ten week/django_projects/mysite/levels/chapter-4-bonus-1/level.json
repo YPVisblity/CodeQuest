@@ -1,0 +1,11 @@
+{
+  "id": "chapter-4-bonus-1",
+  "chapter": "第 4 章 解鎖關卡",
+  "level": "4-1 bonus",
+  "title": "解鎖關卡",
+  "difficulty": "20％",
+  "story_url": "",
+  "summary": "綜合第 3 章的空值清洗、平均值計算與 Matplotlib 動態座標，畫出感測器趨勢圖",
+  "warn": "返回題目點選按鈕，進入關卡",
+  "unlock_rule": "free"
+}

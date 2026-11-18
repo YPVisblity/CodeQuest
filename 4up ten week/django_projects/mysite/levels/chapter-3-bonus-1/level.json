@@ -1,0 +1,11 @@
+{
+  "id": "chapter-3-bonus-1",
+  "chapter": "第 3 章 解鎖關卡",
+  "level": "3-1 bonus",
+  "title": "解鎖關卡",
+  "difficulty": "50％",
+  "story_url": "",
+  "summary": "綜合第 2 章的函式、檔案讀取與例外處理，統計含有壞資料的任務日誌",
+  "warn": "返回題目點選按鈕，進入關卡",
+  "unlock_rule": "free"
+}
