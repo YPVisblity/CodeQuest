@@ -1,0 +1,10 @@
+{
+  "id": "chapter-3-bonus-1",
+  "chapter": "第 3 章加分題",
+  "level": "3-1 bonus",
+  "title": "任務日誌統計",
+  "difficulty": "解鎖挑戰",
+  "summary": "讀取任務日誌，統計有效筆數、分數總和、最高分者與錯誤行數。",
+  "warn": "完成程式後提交評測",
+  "unlock_rule": "free"
+}
